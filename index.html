@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poesia sull'Estate 2025</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to bottom, #87CEEB, #FFD700);
+            color: #333;
+            text-align: center;
+            padding: 50px;
+            animation: fadeIn 2s ease-in;
+        }
+        .poesia {
+            font-size: 1.5em;
+            line-height: 1.6;
+            margin: 20px auto;
+            max-width: 600px;
+            animation: slideIn 3s ease-out;
+        }
+        .verso {
+            animation: bounce 2s infinite alternate;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        @keyframes slideIn {
+            from { transform: translateY(-50px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+        @keyframes bounce {
+            from { transform: translateY(0); }
+            to { transform: translateY(-10px); }
+        }
+        audio {
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Poesia sull'Estate 2025</h1>
+    <div class="poesia">
+        <p class="verso">Sotto il sole ardente dell'estate venticinque,</p>
+        <p class="verso">il mare sussurra segreti antichi,</p>
+        <p class="verso">onde danzano in ritmi eterni,</p>
+        <p class="verso">mentre il vento porta profumi di libertà.</p>
+        <p class="verso">Giorni infiniti, notti stellate,</p>
+        <p class="verso">cuori leggeri, sogni volanti,</p>
+        <p class="verso">l'estate 2025, un abbraccio caldo,</p>
+        <p class="verso">che scalda l'anima e illumina il cammino.</p>
+    </div>
+    <audio controls autoplay loop>
+        <source src="https://www.soundjay.com/misc/sounds/bell-ringing-05.wav" type="audio/wav">
+        Il tuo browser non supporta l'elemento audio.
+    </audio>
+</body>
+</html>
